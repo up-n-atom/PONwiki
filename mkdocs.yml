@@ -142,7 +142,9 @@ nav:
       - Potron Technology:
         - X-ONU-SFPP: xgs-pon/ont/potron-technology/x-onu-sfpp.md
       - Wintop Optical Technology:
-        - WT-ONU-STICK: xgs-pon/ont/wintop-optical-technology/wt-onu-stick.md
+        - WT-ONU-STICK: xgs-pon/ont/wintop-optical-technology/wt-onu-stick.md        
+      - ZISACOM:
+        - OP151XGS: xgs-pon/ont/zisacom/op151xgs.md
   - TOOLS:
     - tools/index.md
     - VLAN Analyser: tools/vlan.md
