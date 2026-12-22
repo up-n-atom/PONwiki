@@ -19,7 +19,7 @@ ont: BGW720-400
 
 # Masquerade as the AT&T Inc. BGW720-400 with the WAS-110 or HLX-SFPX
 
-![Bypass family](masquerade-as-the-att-inc-bgw720-400-with-the-was-110/bypass_bgw620.webp){ class="nolightbox" }
+![Bypass family](masquerade-as-the-att-inc-bgw720-400-with-the-was-110/bypass_bgw720.webp){ class="nolightbox" }
 
 <!-- more -->
 <!-- nocont -->
@@ -87,13 +87,13 @@ To masquerade, you will need the original ONT serial number and other identifier
 
         | Attribute                  | Value                   | Remarks                                       |
         | -------------------------- | -----------------       | --------------------------------------------- |
-        | PON Serial Number (ONT ID) | COMM&hellip;            | Replace with the ONT ID from the bottom label |
+        | PON Serial Number (ONT ID) | WNCB&hellip;            | Replace with the ONT ID from the bottom label |
         | Equipment ID               | iONT720400X             |                                               |
         | Hardware Version           | BGW720-400_2.3          |                                               |
         | Sync Circuit Pack Version  | :check_mark:            |                                               |
-        | Software Version A         | ATT720-400_7.36.23_B_Psec           | Verify Software Version at <https://192.168.1.254/device/system-information>                           |
-        | Software Version B         | ATT720-400_7.36.23_B_Psec           | Verify Software Version at <https://192.168.1.254/device/system-information>                           |
-        | MIB File                   | /etc/mibs/prx300_1U.ini | Not determined yet                      |
+        | Software Version A         | ATT720_7.36.23         | Verify Software Version at <https://192.168.1.254/device/system-information>                           |
+        | Software Version B         | ATT720_7.36.23           | Verify Software Version at <https://192.168.1.254/device/system-information>                           |
+        | MIB File                   | /etc/mibs/prx300_1U.ini |                       |
 
     3. From the __8311 Configuration__ page, on the __ISP Fixes__ tab, enable __Fix VLANs__ from the drop-down.
 
@@ -112,12 +112,12 @@ To masquerade, you will need the original ONT serial number and other identifier
         !!! info "All attributes below are <ins>mandatory</ins>"
 
         ``` sh
-        fwenv_set -8 gpon_sn COMM...
-        fwenv_set -8 equipment_id iONT620700X
-        fwenv_set -8 hw_ver BGW620-700_2.5
+        fwenv_set -8 gpon_sn WNCB...
+        fwenv_set -8 equipment_id iONT720400X
+        fwenv_set -8 hw_ver BGW720-400_2.3
         fwenv_set -8 cp_hw_ver_sync 1
-        fwenv_set -8 sw_verA BGW620_5.31.9
-        fwenv_set -8 sw_verB BGW620_5.31.9
+        fwenv_set -8 sw_verA BGW720_7.36.23
+        fwenv_set -8 sw_verB BGW720_7.36.23
         fwenv_set -8 fix_vlans 1
         ```
 
@@ -156,8 +156,8 @@ To masquerade, you will need the original ONT serial number and other identifier
         | Equipment ID               | iONT720400X             |                                               |
         | Hardware Version           | BGW720-400_2.3          |                                               |
         | Sync Circuit Pack Version  | Enable            |                                               |
-        | Software Version A         | ATT720-400_7.36.23_B_Psec           | Verify Software Version at <https://192.168.1.254/device/system-information>                           |
-        | Software Version B         | ATT720-400_7.36.23_B_Psec           | Verify Software Version at <https://192.168.1.254/device/system-information>                           |
+        | Software Version A         | ATT720_7.36.23           | Verify Software Version at <https://192.168.1.254/device/system-information>                           |
+        | Software Version B         | ATT720_7.36.23           | Verify Software Version at <https://192.168.1.254/device/system-information>                           |
         | MIB File                   | /etc/mibs/prx300_1U.ini | Not determined yet                      |                         |
 
     4. Click __Save & Reboot__ to apply the parameters.
